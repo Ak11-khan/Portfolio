@@ -1,24 +1,149 @@
 @import "../../variable.css";
-.gradientText {
-  /* background: linear-gradient(to right, #dfceca, #feb47b); */
-  /* -webkit-background-clip: text; */
-  /* -webkit-text-fill-color: transparent; */
-}
-.heroImg {
-  overflow: hidden; /* Hide any overflow */
-  width: min(400px, 80vw);
-  aspect-ratio: 1 / 1;
 
-  border: 4px solid transparent;
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 32px;
+  padding: 56px 48px;
+  border-radius: 24px;
+  background: rgba(18, 7, 67, 0.55);
+}
+
+.heroText {
+  max-width: 560px;
+  text-align: left;
+}
+
+.eyebrow {
+  color: #c78abf;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.name {
+  color: #fff;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: #dfd9ff;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 2px solid #777dcc;
+  transition: transform 0.15s;
+}
+
+.primaryBtn {
+  background: #777dcc;
+  color: #fff;
+}
+
+.secondaryBtn {
+  background: #fff;
+  color: #4a3fbf;
+}
+
+.primaryBtn:hover,
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+}
+
+.stats {
+  display: flex;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 32px;
+  border-left: 1px solid rgba(223, 217, 255, 0.35);
+}
+
+.stat:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.statNumber {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.statLabel {
+  color: #b9b2e6;
+  font-size: 13px;
+}
+
+.heroImg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: min(320px, 70vw);
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
-  background: linear-gradient(#120743, #ffffff00),
-    linear-gradient(45deg, #270f8b, #06b6d4, #c78abf, #270f8b);
-  background-origin: border-box;
-  background-clip: content-box, border-box;
-  box-shadow: 0 0 50px rgba(70, 206, 202, 0.718);
+  overflow: hidden;
+  /* colorful gradient ring from my old design */
+  border: 10px solid transparent;
+  background: linear-gradient(#120743, #120743) padding-box,
+    linear-gradient(45deg, #270f8b, #06b6d4, #c78abf, #270f8b) border-box;
+  box-shadow: 0 0 50px rgba(70, 206, 202, 0.55);
 }
 
 .heroImg img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+}
+
+/* phone screens */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column-reverse;
+    padding: 40px 20px;
+  }
+
+  .heroText {
+    text-align: center;
+  }
+
+  .name {
+    font-size: 40px;
+  }
+
+  .buttons,
+  .stats {
+    justify-content: center;
+  }
+
+  .stat {
+    padding: 0 14px;
+  }
+
+  .heroImg {
+    width: min(260px, 65vw);
+  }
 }
