@@ -6,6 +6,8 @@
 }
 .heroImg {
   overflow: hidden; /* Hide any overflow */
+  width: min(400px, 80vw);
+  aspect-ratio: 1 / 1;
 
   border: 4px solid transparent;
   border-radius: 50%;
@@ -14,4 +16,9 @@
   background-origin: border-box;
   background-clip: content-box, border-box;
   box-shadow: 0 0 50px rgba(70, 206, 202, 0.718);
+}
+
+.heroImg img {
+  width: 100%;
+  height: 100%;
 }
