@@ -38,23 +38,28 @@ const Hero = ({ scrollToServices }) => {
         variants={containerVariants} 
         initial="hidden"
         animate="visible"
-        >Software Developer</motion.h1>
+        >Software Developer | Python, LLM &amp; Agentic AI | React, Node.js, Laravel</motion.h1>
 
         <motion.p className="text-white lg:text-lg  text-base line-clamp-4 leading-1 mb-10 md:mb-12" 
          initial={{ opacity: 0 }}
          animate={{ opacity: 1 }}
          transition={{ delay: 0.3, duration: 0.5 }}        
         >
-          Crafting innovative solutions that elevate your projects to the next level. I specialize in creating seamless applications and optimizing user experiences to drive results. Let's bring your ideas to life!
+          I build web apps from clean interfaces to the APIs and databases behind them, with 6+ years of experience. Today I also build AI apps in Python: LLM agents, RAG, and workflows on local models.
         </motion.p>
+        <div className="flex flex-wrap gap-3">
         <button className="  text-white bg-purple-lightPurple rounded border-none mt-4 px-5 py-3  md:" onClick={scrollToServices}>
 
                About Me
         </button>
+        <a className="text-white border border-purple-lightPurple rounded mt-4 px-5 py-3" href="https://github.com/Ak11-khan" target="_blank" rel="noopener noreferrer">
+               GitHub
+        </a>
+        </div>
       </motion.div>
       <div className=" w-full lg:w-1/2 flex rounded-full justify-center items-center"  >
       <div className={style.heroImg}>
-        <img className="object-cover" src="./images/dummy-women.png"></img>
+        <img className="object-cover" src="./images/arfa-khan.jpg" alt="Arfa Khan"></img>
         </div>
       </div>
       

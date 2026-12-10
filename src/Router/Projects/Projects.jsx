@@ -24,7 +24,7 @@ const Projects = () => {
                 <img
                   className="rounded w-full h-full  object-fill"
                   src={getImageUrl(project.imageSrc)}
-                  alt={project.title}
+                  alt={project.name}
                 />
               </div>
               <h3 className={style.cardTitle}>{project.name}</h3>
@@ -44,14 +44,28 @@ const Projects = () => {
                 ))}
               </div>
 
-              <a
-                href={project.source_code_link}
-                className={style.cardButton}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Click Here
-              </a>
+              <div className="flex justify-center gap-3">
+                {project.source_code_link && (
+                  <a
+                    href={project.source_code_link}
+                    className={style.cardButton}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Code
+                  </a>
+                )}
+                {project.live_link && (
+                  <a
+                    href={project.live_link}
+                    className={style.cardButton}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo
+                  </a>
+                )}
+              </div>
             </div>
           </div>
         ))}
