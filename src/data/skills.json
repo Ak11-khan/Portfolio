@@ -1,5 +1,13 @@
 [
   {
+    "title": "HTML",
+    "imageSrc": "jsonImage/html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "jsonImage/css.png"
+  },
+  {
     "title": "JavaScript",
     "imageSrc": "jsonImage/js.png"
   },
@@ -10,14 +18,6 @@
   {
     "title": "Node.js",
     "imageSrc": "jsonImage/node.png"
-  },
-  {
-    "title": "CSS",
-    "imageSrc": "jsonImage/css.png"
-  },
-  {
-    "title": "HTML",
-    "imageSrc": "jsonImage/html.png"
   },
   {
     "title": "PHP",
@@ -36,27 +36,7 @@
     "imageSrc": "jsonImage/mysql.png"
   },
   {
-    "title": "MongoDB",
-    "imageSrc": "jsonImage/mongodb.png"
-  },
-  {
-    "title": "Tailwind CSS",
-    "imageSrc": "jsonImage/tailwindcss.png"
-  },
-  {
-    "title": "GitHub Actions",
-    "imageSrc": "jsonImage/githubactions.png"
-  },
-  {
-    "title": "Vercel",
-    "imageSrc": "jsonImage/vercel.png"
-  },
-  {
     "title": "Git",
     "imageSrc": "jsonImage/git-icon.png"
-  },
-  {
-    "title": "Figma",
-    "imageSrc": "jsonImage/figma.png"
   }
 ]
