@@ -6,7 +6,7 @@
 }
 .heroImg {
   overflow: hidden; /* Hide any overflow */
-  width: min(400px, 80vw);
+  width: min(320px, 70vw);
   aspect-ratio: 1 / 1;
 
   border: 4px solid transparent;
