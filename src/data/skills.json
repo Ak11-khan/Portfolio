@@ -20,8 +20,40 @@
     "imageSrc": "jsonImage/html.png"
   },
   {
+    "title": "PHP",
+    "imageSrc": "jsonImage/php.png"
+  },
+  {
+    "title": "Laravel",
+    "imageSrc": "jsonImage/laravel.png"
+  },
+  {
+    "title": "Python",
+    "imageSrc": "jsonImage/python.png"
+  },
+  {
+    "title": "MySQL",
+    "imageSrc": "jsonImage/mysql.png"
+  },
+  {
+    "title": "MongoDB",
+    "imageSrc": "jsonImage/mongodb.png"
+  },
+  {
+    "title": "Tailwind CSS",
+    "imageSrc": "jsonImage/tailwindcss.png"
+  },
+  {
+    "title": "GitHub Actions",
+    "imageSrc": "jsonImage/githubactions.png"
+  },
+  {
+    "title": "Vercel",
+    "imageSrc": "jsonImage/vercel.png"
+  },
+  {
     "title": "Git",
-     "imageSrc": "jsonImage/git-icon.png"
+    "imageSrc": "jsonImage/git-icon.png"
   },
   {
     "title": "Figma",
