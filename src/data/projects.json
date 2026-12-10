@@ -1,40 +1,71 @@
 [
-    {
-      "imageSrc": "jsonImage/website7.png",
-      "name": "Project One",
-      "description": "A brief description of Project One.",
-      "tags": [
-        { "name": "React", "color": "text-blue" },
-        { "name": "Node.js", "color": "text-green" },
-        { "name": "Tailwind", "color": "text-green" }
-      ],
-      "image": "path/to/image1.jpg",
-      "source_code_link": "https://www.yahoo.com"
-    },
-    {
-      "imageSrc": "jsonImage/website11.png",
-      "name": "Project Two",
-      "description": "A brief description of Project Two.",
-      "tags": [
-        { "name": "Javascript", "color": "text-yellow" },
-        { "name": "jquery", "color": "text-yellow" },
-        { "name": "PHP", "color": "text-yellow" },
-        { "name": "Html", "color": "text-yellow" }
-      ],
-      "image": "path/to/image2.jpg",
-      "source_code_link": "https://www.figma.com/design/x1NepStWOd9GZoBoD4NtMk/support-page?node-id=0-1&node-type=canvas&t=QXJojFZ04FgBJc1h-0"
-    },
-    {
-      "imageSrc": "jsonImage/website6.PNG",
-      "name": "Project Three",
-      "description": "A brief description of Project Two.",
-      "tags": [
-        { "name": "React", "color": "text-yellow" },
-        { "name": "Javascript", "color": "text-yellow" },
-        { "name": "RestAPI", "color": "text-yellow" }
-      ],
-      "image": "path/to/image2.jpg",
-      "source_code_link": "https://www.figma.com/design/8NfQj5sxPbDuZ44tEMwAiT/Project3?node-id=0-1&node-type=canvas&t=qBg6hqWo4yYI9NWE-0"
-    }
-  ]
-  
+  {
+    "imageSrc": "jsonImage/projects/scam-shield.png",
+    "name": "Scam Shield",
+    "description": "A private, on-device AI assistant that helps older adults check if a message is safe, suspicious, or a scam.",
+    "tags": [
+      { "name": "Python", "color": "text-yellow" },
+      { "name": "RAG", "color": "text-green" },
+      { "name": "Ollama", "color": "text-blue" },
+      { "name": "Streamlit", "color": "text-green" }
+    ],
+    "source_code_link": "https://github.com/Ak11-khan/scam-shield"
+  },
+  {
+    "imageSrc": "jsonImage/projects/northstar-ava.png",
+    "name": "NorthstarAuto (AVA)",
+    "description": "Auto insurance portal (classroom prototype) with AVA, an AI assistant that explains policies in plain language.",
+    "tags": [
+      { "name": "AI assistant", "color": "text-green" },
+      { "name": "Vercel", "color": "text-blue" }
+    ],
+    "live_link": "https://northstar-auto.vercel.app"
+  },
+  {
+    "imageSrc": "jsonImage/projects/laravel-realtime-chat.png",
+    "name": "Laravel Realtime Chat",
+    "description": "One-to-one chat with live messages, online/offline status, user search and groups.",
+    "tags": [
+      { "name": "Laravel", "color": "text-yellow" },
+      { "name": "Pusher", "color": "text-green" },
+      { "name": "Laravel Echo", "color": "text-blue" },
+      { "name": "jQuery", "color": "text-yellow" }
+    ],
+    "source_code_link": "https://github.com/Ak11-khan/laravel-realtime-chat"
+  },
+  {
+    "imageSrc": "jsonImage/projects/sugar-lane-bakery.png",
+    "name": "Sugar Lane Bakery",
+    "description": "Online bakery shop with filters, a \"build your own cookie box\" feature and a saved cart.",
+    "tags": [
+      { "name": "HTML", "color": "text-yellow" },
+      { "name": "CSS", "color": "text-blue" },
+      { "name": "JavaScript", "color": "text-yellow" }
+    ],
+    "source_code_link": "https://github.com/Ak11-khan/sugar-lane-bakery",
+    "live_link": "https://ak11-khan.github.io/sugar-lane-bakery/"
+  },
+  {
+    "imageSrc": "jsonImage/projects/grocery-store.png",
+    "name": "Grocery Store (PHP → Laravel)",
+    "description": "E-commerce store with an admin panel, first built in plain PHP and MySQL, then rebuilt in Laravel.",
+    "tags": [
+      { "name": "PHP", "color": "text-blue" },
+      { "name": "MySQL", "color": "text-green" },
+      { "name": "Laravel", "color": "text-yellow" }
+    ],
+    "source_code_link": "https://github.com/Ak11-khan/grocery-store-laravel"
+  },
+  {
+    "imageSrc": "jsonImage/projects/my-todo-list.png",
+    "name": "My To-Do List",
+    "description": "Add, tick, filter and delete tasks. Tested on every push with Playwright and GitHub Actions.",
+    "tags": [
+      { "name": "JavaScript", "color": "text-yellow" },
+      { "name": "Playwright", "color": "text-green" },
+      { "name": "GitHub Actions", "color": "text-blue" }
+    ],
+    "source_code_link": "https://github.com/Ak11-khan/my-todo-list",
+    "live_link": "https://ak11-khan.github.io/my-todo-list/"
+  }
+]

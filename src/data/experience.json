@@ -1,53 +1,64 @@
 [
   {
-    "title": "Software Developer (Contract)",
-    "company": "Matsing Technology",
-    "location": "Remote",
+    "title": "Web Developer & Digital Marketing Associate",
+    "company": "3 Ace Technologies",
+    "location": "United States",
+    "dates": "2024-2026",
+    "summary": [
+      "Developed and customized company WordPress websites, writing custom code to update pages, layouts, and features.",
+      "Designed UI/UX visuals for social media posts and marketing content.",
+      "Wrote and published LinkedIn posts to grow the company's online presence.",
+      "Made sales calls to potential clients and supported business development."
+    ],
+    "imageSrc": "jsonImage/image-25.png"
+  },
+  {
+    "title": "Software Developer",
+    "company": "MatSing",
+    "location": "Richardson, Texas",
     "dates": "2025",
     "summary": [
-      "Designed and developed a product support portal with separate admin and client dashboards.",
-      "Built a client-facing data dashboard with organized visualizations and daily, weekly, and monthly filters.",
-      "Modernized a critical internal dashboard, improving user navigation efficiency by 70% through responsive design and reusable components.",
-      "Developed advanced search filters, dynamic pagination, formatted data export, and resolved 15+ critical UI bugs."
+      "Built a product support portal from scratch with separate admin and client dashboards.",
+      "Added data visualization with daily, weekly, and monthly filters for quick insights.",
+      "Led a UI/UX overhaul that improved dashboard navigation efficiency by 70% and fixed 15+ critical UI bugs.",
+      "Added search, pagination, and data export features, and managed Git workflows, pull requests, and code reviews."
     ],
     "imageSrc": "jsonImage/image-26.png"
   },
   {
     "title": "Software Developer",
-    "company": "A #1 Air",
+    "company": "A#1 Air, Inc.",
     "location": "Lewisville, Texas",
     "dates": "2022-2024",
     "summary": [
-      "Developed a customer service platform using Laravel and MySQL for complaint management and dispatch tracking.",
-      "Built a real-time chat application using WebSockets and Laravel, reducing customer service response time by 40%.",
-      "Improved application performance by 30% through JavaScript and CSS optimization.",
-      "Designed relational database schemas and efficient CRUD operations for reliable data management."
+      "Built a real-time, event-driven chat application using WebSockets and a Laravel backend, reducing customer service response time by 40%.",
+      "Developed a customer service platform with complaint management, query resolution, and real-time dispatch tracking.",
+      "Designed relational database schemas in MySQL and built efficient CRUD services for high-throughput data management.",
+      "Improved application performance by 30% through code optimizations and SQL query tuning."
     ],
     "imageSrc": "jsonImage/image-22.png"
   },
   {
     "title": "Junior Developer",
-    "company": "ALPHA AI SOLUTIONS",
+    "company": "Alpha AI Solutions",
     "location": "McKinney, Texas",
     "dates": "2019-2022",
     "summary": [
-      "Reduced page load times by an average of 40% by optimizing HTML, JavaScript, and CSS.",
-      "Contributed to 5+ major feature releases in an Agile team, participating in code reviews and documentation.",
-      "Performed thorough testing of new features, reducing post-deployment bug reports by 15%.",
-      "Reduced user-reported UI issues by 25% and improved application efficiency by 20%."
+      "Contributed to 5+ major feature releases in an Agile team and authored technical documentation.",
+      "Identified and resolved runtime bottlenecks, boosting application efficiency by 20% and page speed by 40%.",
+      "Reduced user-reported software issues by 25% by designing intuitive, user-focused UI interfaces."
     ],
     "imageSrc": "jsonImage/image-23.png"
   },
   {
-    "title": "QA Tester / Analyst",
-    "company": "MUSHKO ELECTRONICS",
-    "location": "Karachi, Pakistan",
+    "title": "Quality Assurance Tester",
+    "company": "Unity Analytics",
+    "location": "Sindh, Pakistan",
     "dates": "2018-2019",
     "summary": [
       "Tested customer portal features, including login, payments, and account management.",
-      "Created and executed test cases using QTP for front-end testing and SQL for back-end testing.",
-      "Reported bugs and collaborated with developers to resolve issues.",
-      "Ensured application functionality and supported quality assurance processes."
+      "Created and executed test cases, using QTP for front-end testing and SQL for back-end testing.",
+      "Reported bugs and worked with developers to resolve issues."
     ],
     "imageSrc": "jsonImage/building.png"
   }
