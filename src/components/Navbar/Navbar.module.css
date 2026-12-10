@@ -1,0 +1,27 @@
+
+/* AK logo with the same gradient ring as my hero photo */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  background: linear-gradient(#120743, #120743) padding-box,
+    linear-gradient(45deg, #270f8b, #06b6d4, #c78abf, #270f8b) border-box;
+  transition: transform 0.2s;
+}
+
+.logo:hover {
+  transform: rotate(-8deg) scale(1.05);
+}
+
+.logoText {
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #9fd8ff, #c78abf);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
