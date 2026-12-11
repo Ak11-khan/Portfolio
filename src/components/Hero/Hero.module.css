@@ -34,12 +34,9 @@
   margin-bottom: clamp(10px, 2vh, 20px);
 }
 
-/* colorful "Hi," like my logo and photo ring */
+/* light pink "Hi," */
 .hi {
-  background: linear-gradient(90deg, #06b6d4, #c78abf);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #f5b8e0;
 }
 
 .intro {
