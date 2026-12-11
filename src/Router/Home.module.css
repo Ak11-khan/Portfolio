@@ -8,3 +8,9 @@ border-radius: 8px; */
     
     /* background:  #120743; */
 }
+/* same width as the hero */
+.homeContainer {
+  max-width: 1150px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}

@@ -1,7 +1,11 @@
 [
-    { "name": "HTML & CSS", "percentage": 90, "color": "#270f8b" },
-    { "name": "JavaScript", "percentage": 75, "color": "#270f8b" },
-    { "name": "ReactJS", "percentage": 30, "color": "#270f8b" },
-    { "name": "PHP", "percentage": 80, "color": "#270f8b" }
-  ]
+  { "name": "HTML & CSS", "percentage": 90, "color": "#270f8b" },
+  { "name": "JavaScript", "percentage": 85, "color": "#270f8b" },
+  { "name": "React", "percentage": 80, "color": "#270f8b" },
+  { "name": "PHP & Laravel", "percentage": 80, "color": "#270f8b" },
+  { "name": "MySQL", "percentage": 80, "color": "#270f8b" },
+  { "name": "Node.js", "percentage": 70, "color": "#270f8b" },
+  { "name": "Python & AI", "percentage": 65, "color": "#270f8b" },
+  { "name": "Testing", "percentage": 75, "color": "#270f8b" }
+]
   

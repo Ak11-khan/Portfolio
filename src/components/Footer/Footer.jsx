@@ -1,7 +1,7 @@
 import React from "react";
 import style from "./Footer.module.css"
+import { Link } from "react-router-dom";
 import { FaGithub } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedinIn } from "react-icons/fa6";
 
 const Footer = () => {
@@ -9,30 +9,29 @@ const Footer = () => {
     <footer className={style.footer}>
    
       <div className={style.social}>
-        <a href="#">
+        <a href="https://www.linkedin.com/in/arfa-khan1" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
         <FaLinkedinIn />
         </a>
-        <a href="#">
+        <a href="https://github.com/Ak11-khan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
         <FaGithub />
-        </a>
-    
-        <a href="#">
-        <FaXTwitter />
         </a>
       </div>
 
       <ul className={style.list}>
         <li>
-          <a href="#">FAQ</a>
+          <Link to="/">Home</Link>
         </li>
         <li>
-          <a href="#">Project</a>
+          <Link to="/projects">Projects</Link>
         </li>
         <li>
-          <a href="#">About Me</a>
+          <Link to="/dashboard">Dashboard</Link>
         </li>
         <li>
-          <a href="#">Contact</a>
+          <Link to="/contact">Contact</Link>
+        </li>
+        <li>
+          <a href="/ArfaKhan_Software_Developer_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
         </li>
         {/* Testimonial hidden until I collect real reviews
         <li>
@@ -40,7 +39,7 @@ const Footer = () => {
         </li> */}
       </ul>
       <p className={style.copyright}>
-      Copyright © Arfa Khan | All Right Reserved 2024 
+      Copyright © Arfa Khan | All Rights Reserved {new Date().getFullYear()} 
       </p>
   
     </footer>

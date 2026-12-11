@@ -1,6 +1,6 @@
 .contactSection{
-  height: 200vh;
-  margin-top: 56px;
+  margin: 40px auto;
+  max-width: 1150px;
 }
 .contactContainer {
   display: grid;

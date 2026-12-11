@@ -8,6 +8,7 @@ import Contact from './Router/Contact/Contact'
 
 import './App.css'
 import Navbar from './components/Navbar/Navbar'
+import Footer from './components/Footer/Footer'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -24,6 +25,8 @@ function App() {
     <Route path='/profile' element={<Profile />}></Route> */}
 
    </Routes>
+   {/* footer shows on every page */}
+   <div className="m-0 p-4"><Footer /></div>
    </BrowserRouter>
   )
 }

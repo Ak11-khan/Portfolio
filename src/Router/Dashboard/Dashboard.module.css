@@ -1,7 +1,7 @@
 .dashboardContainer{
-  margin-top: 56px;
-  height: 250vh;
-  
+  margin: 40px auto;
+  max-width: 1150px;
+  padding: 0 16px;
 }
 
 .mySkills {
@@ -23,7 +23,8 @@
 .dashboardBox {
     display: flex;
     flex-wrap: wrap; /* Allows wrapping if needed */
-    justify-content: space-between; /* Ensures even spacing */
+    justify-content: center; /* Ensures even spacing */
+    gap: 8px 40px;
     padding: 24px;
     color: white;
     background: linear-gradient(to bottom, #958db3, #f0eff3,#958db3);
@@ -38,8 +39,7 @@
   
   .statBox {
     /* width: 1024px; 251 285*/
-    width: 180px;
-    height: 200px;
+    width: 170px;
     color: rgb(6, 6, 6);
   background: transparent;
     border-radius: 8px;
@@ -94,4 +94,37 @@
       padding: 25px;
     }
  
+}
+.mySkills {
+  text-align: center;
+}
+
+.cvBtn {
+  display: inline-block;
+  background-color: #777dcc;
+  padding: 10px 22px;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.cvBtn:hover {
+  background-color: #ffffff;
+  color: #4a3fbf;
+  transform: translateY(-2px);
+}
+
+@media screen and (max-width: 830px) {
+  .dashboardBox {
+    max-width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .statBox {
+    width: 140px;
+    padding: 12px;
+  }
 }

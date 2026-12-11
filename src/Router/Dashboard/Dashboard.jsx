@@ -19,14 +19,16 @@ const Dashboard = () => {
       <div className={style.mySkills}>
         <h3 className="text-purple-lightPurple lg:text-3xl text-2xl font-semibold">My <span className="text-white lg:text-3xl text-2xl font-thin">Progress</span></h3>
         <p className="text-white lg:text-lg  text-base line-clamp-4 leading-1 mt-2 mb-8">
-          Expert in crafting exceptional digital experiences with a strong grasp
-          of HTML, CSS, JavaScript, ReactJS, and PHP. I focus on creating
-          intuitive and visually appealing interfaces while ensuring robust
-          functionality.
+          How strong I am in the tools I use every day. I build full-stack web
+          apps with React, Laravel and MySQL, and I keep growing in Python and AI.
         </p>
-        <a href="/ArfaKhan_Software_Developer_Resume.pdf" download>
-
-        <button>Download CV</button>
+        <a
+          href="/ArfaKhan_Software_Developer_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={style.cvBtn}
+        >
+          Download CV
         </a>
       </div>
       {/* <h2 className="text-white lg:text-3xl text-2xl font-semibold mt-10 p-6 mb-4">Dashboard</h2> */}
