@@ -1,11 +1,9 @@
 
-/* terminal style logo:  >_ <ArfaKhan /> */
+/* logo: colorful "A" box + my name */
 .logo {
   display: flex;
   align-items: center;
-  font-family: "Fira Code", Consolas, "Courier New", monospace;
-  font-size: 22px;
-  font-weight: 700;
+  gap: 12px;
   white-space: nowrap;
   transition: transform 0.2s;
 }
@@ -14,22 +12,34 @@
   transform: translateY(-2px);
 }
 
-.prompt {
-  color: #06b6d4;
-  margin-right: 12px;
-}
-
-.bracket {
-  color: #f5b8e0;
+.logoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #06b6d4, #777dcc, #c78abf);
+  color: #120743;
+  font-size: 22px;
+  font-weight: 800;
 }
 
 .logoName {
   color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
 }
 
 @media (max-width: 480px) {
-  .logo {
-    font-size: 17px;
+  .logoBox {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+
+  .logoName {
+    font-size: 18px;
   }
 }
 
