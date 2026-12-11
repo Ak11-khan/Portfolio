@@ -38,9 +38,10 @@ const Navbar = () => {
         <Link to="/contact" className="">
           Contact
         </Link>
+        {/* Testimonial hidden until I collect real reviews
         <Link to="/profile" className="">
         Testimonial
-        </Link>
+        </Link> */}
       </div>
 
       {/* Mobile Menu (Optional: for when the button is clicked) */}
@@ -58,9 +59,10 @@ const Navbar = () => {
           <Link to="/contact" className="" onClick={toggleMenu}>
             Contact
           </Link>
+          {/* Testimonial hidden until I collect real reviews
           <Link to="/profile" className="" onClick={toggleMenu}>
            Testimonial
-          </Link>
+          </Link> */}
         </div>
       )}
     </div>

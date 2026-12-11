@@ -34,9 +34,10 @@ const Footer = () => {
         <li>
           <a href="#">Contact</a>
         </li>
+        {/* Testimonial hidden until I collect real reviews
         <li>
           <a href="#">Testimonial</a>
-        </li>
+        </li> */}
       </ul>
       <p className={style.copyright}>
       Copyright © Arfa Khan | All Right Reserved 2024 
