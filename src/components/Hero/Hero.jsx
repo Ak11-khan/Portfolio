@@ -37,7 +37,7 @@ const Hero = () => {
         </motion.p>
 
         <motion.h1 className={style.name} variants={itemVariants}>
-          Hi, I'm Arfa Khan
+          <span className={style.hi}>Hi,</span> I'm Arfa Khan
         </motion.h1>
 
         <motion.p className={style.intro} variants={itemVariants}>

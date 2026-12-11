@@ -34,6 +34,14 @@
   margin-bottom: clamp(10px, 2vh, 20px);
 }
 
+/* colorful "Hi," like my logo and photo ring */
+.hi {
+  background: linear-gradient(90deg, #06b6d4, #c78abf);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .intro {
   color: #dfd9ff;
   font-size: clamp(15px, 2.4vh, 18px);
