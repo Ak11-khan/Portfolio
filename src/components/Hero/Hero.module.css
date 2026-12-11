@@ -6,8 +6,11 @@
   justify-content: space-between;
   gap: 40px;
   max-width: 1150px;
-  margin: 32px auto 0;
-  padding: 56px 24px;
+  margin: 0 auto;
+  padding: 16px 24px 32px;
+  /* whole hero fits on the first screen (minus the navbar) */
+  box-sizing: border-box;
+  min-height: calc(100vh - 90px);
 }
 
 .heroText {
@@ -25,24 +28,24 @@
 
 .name {
   color: #fff;
-  font-size: 56px;
+  font-size: clamp(36px, 7vh, 56px);
   font-weight: 700;
   line-height: 1.15;
-  margin-bottom: 20px;
+  margin-bottom: clamp(10px, 2vh, 20px);
 }
 
 .intro {
   color: #dfd9ff;
-  font-size: 18px;
+  font-size: clamp(15px, 2.4vh, 18px);
   line-height: 1.6;
-  margin-bottom: 32px;
+  margin-bottom: clamp(16px, 3.5vh, 32px);
 }
 
 .buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  margin-bottom: 40px;
+  margin-bottom: clamp(20px, 4vh, 40px);
 }
 
 .primaryBtn,
@@ -101,7 +104,7 @@
 .heroImg {
   box-sizing: border-box;
   flex-shrink: 0;
-  width: min(320px, 70vw);
+  width: min(320px, 55vh, 70vw);
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   overflow: hidden;
@@ -122,7 +125,8 @@
 @media (max-width: 900px) {
   .hero {
     flex-direction: column-reverse;
-    padding: 40px 20px;
+    justify-content: center;
+    padding: 24px 20px;
   }
 
   .heroText {
@@ -143,6 +147,6 @@
   }
 
   .heroImg {
-    width: min(260px, 65vw);
+    width: min(220px, 30vh, 65vw);
   }
 }
