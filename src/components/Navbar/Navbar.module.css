@@ -44,3 +44,18 @@
   padding-right: 24px;
   box-sizing: border-box;
 }
+
+/* Resume button in the menu */
+.resumeBtn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  background: #f5b8e0;
+  color: #120743;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.resumeBtn:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}

@@ -41,6 +41,14 @@ const Navbar = () => {
         <Link to="/contact" className="">
           Contact
         </Link>
+        <a
+          href="/ArfaKhan_Software_Developer_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.resumeBtn}
+        >
+          Resume
+        </a>
         {/* Testimonial hidden until I collect real reviews
         <Link to="/profile" className="">
         Testimonial
@@ -62,6 +70,14 @@ const Navbar = () => {
           <Link to="/contact" className="" onClick={toggleMenu}>
             Contact
           </Link>
+          <a
+            href="/ArfaKhan_Software_Developer_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.resumeBtn}
+          >
+            Resume
+          </a>
           {/* Testimonial hidden until I collect real reviews
           <Link to="/profile" className="" onClick={toggleMenu}>
            Testimonial
