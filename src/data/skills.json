@@ -1,5 +1,13 @@
 [
   {
+    "title": "HTML",
+    "imageSrc": "jsonImage/html.png"
+  },
+  {
+    "title": "CSS",
+    "imageSrc": "jsonImage/css.png"
+  },
+  {
     "title": "JavaScript",
     "imageSrc": "jsonImage/js.png"
   },
@@ -12,19 +20,23 @@
     "imageSrc": "jsonImage/node.png"
   },
   {
-    "title": "CSS",
-    "imageSrc": "jsonImage/css.png"
+    "title": "PHP",
+    "imageSrc": "jsonImage/php.png"
   },
   {
-    "title": "HTML",
-    "imageSrc": "jsonImage/html.png"
+    "title": "Laravel",
+    "imageSrc": "jsonImage/laravel.png"
+  },
+  {
+    "title": "Python",
+    "imageSrc": "jsonImage/python.png"
+  },
+  {
+    "title": "MySQL",
+    "imageSrc": "jsonImage/mysql.png"
   },
   {
     "title": "Git",
-     "imageSrc": "jsonImage/git-icon.png"
-  },
-  {
-    "title": "Figma",
-    "imageSrc": "jsonImage/figma.png"
+    "imageSrc": "jsonImage/git-icon.png"
   }
 ]
