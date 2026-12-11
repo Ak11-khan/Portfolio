@@ -1,27 +1,74 @@
 
-/* AK logo with the same gradient ring as my hero photo */
+/* logo: colorful "A" box + my name */
 .logo {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  border: 3px solid transparent;
-  background: linear-gradient(#120743, #120743) padding-box,
-    linear-gradient(45deg, #270f8b, #06b6d4, #c78abf, #270f8b) border-box;
+  gap: 12px;
+  white-space: nowrap;
   transition: transform 0.2s;
 }
 
 .logo:hover {
-  transform: rotate(-8deg) scale(1.05);
+  transform: translateY(-2px);
 }
 
-.logoText {
-  font-size: 20px;
+.logoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #06b6d4, #777dcc, #c78abf);
+  color: #120743;
+  font-size: 22px;
   font-weight: 800;
-  background: linear-gradient(90deg, #9fd8ff, #c78abf);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+}
+
+.logoName {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .logoBox {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+
+  .logoName {
+    font-size: 18px;
+  }
+}
+
+/* navbar lines up with the hero: same width and same side space */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+/* Resume button in the menu */
+.resumeBtn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: 2px solid #777dcc;
+  background: #777dcc; /* same as View Projects */
+  color: #ffffff;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+/* turns white like Get In Touch on hover */
+.resumeBtn:hover {
+  background: #ffffff;
+  color: #4a3fbf;
+  transform: translateY(-2px);
 }

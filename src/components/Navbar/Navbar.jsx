@@ -11,9 +11,10 @@ const Navbar = () => {
   };
 
   return (
-    <div className="relative flex items-center justify-around  text-customPalette-lightPurple  font-bold  py-4  rounded   z-10  md:flex-1 ">
+    <div className={`relative text-customPalette-lightPurple font-bold py-4 z-10 ${styles.navbar}`}>
       <Link to="/" className={styles.logo} aria-label="Arfa Khan - Home">
-        <span className={styles.logoText}>AK</span>
+        <span className={styles.logoBox}>A</span>
+        <span className={styles.logoName}>Arfa Khan</span>
       </Link>
 
       {/* Hamberger icon for small screen */}
@@ -38,6 +39,14 @@ const Navbar = () => {
         <Link to="/contact" className="">
           Contact
         </Link>
+        <a
+          href="/ArfaKhan_Software_Developer_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.resumeBtn}
+        >
+          Resume
+        </a>
         {/* Testimonial hidden until I collect real reviews
         <Link to="/profile" className="">
         Testimonial
@@ -59,6 +68,14 @@ const Navbar = () => {
           <Link to="/contact" className="" onClick={toggleMenu}>
             Contact
           </Link>
+          <a
+            href="/ArfaKhan_Software_Developer_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.resumeBtn}
+          >
+            Resume
+          </a>
           {/* Testimonial hidden until I collect real reviews
           <Link to="/profile" className="" onClick={toggleMenu}>
            Testimonial
