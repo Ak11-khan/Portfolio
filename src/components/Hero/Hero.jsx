@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import style from "../Hero/Hero.module.css";
 
 const containerVariants = {
@@ -46,12 +47,12 @@ const Hero = () => {
         </motion.p>
 
         <motion.div className={style.buttons} variants={itemVariants}>
-          <a href="/projects" className={style.primaryBtn}>
+          <Link to="/projects" className={style.primaryBtn}>
             View Projects
-          </a>
-          <a href="/contact" className={style.secondaryBtn}>
+          </Link>
+          <Link to="/contact" className={style.secondaryBtn}>
             Get In Touch
-          </a>
+          </Link>
         </motion.div>
 
         <motion.div className={style.stats} variants={itemVariants}>
