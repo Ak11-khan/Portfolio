@@ -1,11 +1,7 @@
 [
-  { "name": "HTML & CSS", "percentage": 90, "color": "#270f8b" },
-  { "name": "JavaScript", "percentage": 85, "color": "#270f8b" },
-  { "name": "React", "percentage": 80, "color": "#270f8b" },
-  { "name": "PHP & Laravel", "percentage": 80, "color": "#270f8b" },
-  { "name": "MySQL", "percentage": 80, "color": "#270f8b" },
-  { "name": "Node.js", "percentage": 70, "color": "#270f8b" },
-  { "name": "Python & AI", "percentage": 65, "color": "#270f8b" },
-  { "name": "Testing", "percentage": 75, "color": "#270f8b" }
+  { "group": "Frontend", "skills": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"] },
+  { "group": "Backend", "skills": ["PHP", "Laravel", "Node.js", "Express", "REST APIs"] },
+  { "group": "Databases", "skills": ["MySQL", "MongoDB"] },
+  { "group": "AI", "skills": ["Python", "LLM Agents", "RAG", "Ollama"] },
+  { "group": "Testing & Tools", "skills": ["Playwright", "GitHub Actions", "Git", "Vercel"] }
 ]
-  
