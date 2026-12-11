@@ -1,7 +1,7 @@
 [
-  { "group": "Frontend", "skills": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"] },
-  { "group": "Backend", "skills": ["PHP", "Laravel", "Node.js", "Express", "REST APIs"] },
-  { "group": "Databases", "skills": ["MySQL", "MongoDB"] },
-  { "group": "AI", "skills": ["Python", "LLM Agents", "RAG", "Ollama"] },
-  { "group": "Testing & Tools", "skills": ["Playwright", "GitHub Actions", "Git", "Vercel"] }
+  {"group": "Frontend", "skills": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]},
+  {"group": "Backend", "skills": ["PHP", "Laravel", "Node.js", "Express", "REST APIs"]},
+  {"group": "Databases", "skills": ["MySQL", "MongoDB"]},
+  {"group": "AI", "skills": ["Python", "LLM Agents", "RAG", "Ollama", "Streamlit", "n8n"]},
+  {"group": "Testing & Tools", "skills": ["Playwright", "GitHub Actions", "Git", "Postman", "Vercel"]}
 ]
