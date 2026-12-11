@@ -12,11 +12,9 @@ const Navbar = () => {
 
   return (
     <div className="relative flex items-center justify-around  text-customPalette-lightPurple  font-bold  py-4  rounded   z-10  md:flex-1 ">
-      <img
-        className="object-contain "
-        src="/images/logo1.png"
-        alt="logo"
-      ></img>
+      <Link to="/" className={styles.logo} aria-label="Arfa Khan - Home">
+        <span className={styles.logoText}>AK</span>
+      </Link>
 
       {/* Hamberger icon for small screen */}
 
@@ -40,9 +38,10 @@ const Navbar = () => {
         <Link to="/contact" className="">
           Contact
         </Link>
+        {/* Testimonial hidden until I collect real reviews
         <Link to="/profile" className="">
         Testimonial
-        </Link>
+        </Link> */}
       </div>
 
       {/* Mobile Menu (Optional: for when the button is clicked) */}
@@ -60,9 +59,10 @@ const Navbar = () => {
           <Link to="/contact" className="" onClick={toggleMenu}>
             Contact
           </Link>
+          {/* Testimonial hidden until I collect real reviews
           <Link to="/profile" className="" onClick={toggleMenu}>
            Testimonial
-          </Link>
+          </Link> */}
         </div>
       )}
     </div>

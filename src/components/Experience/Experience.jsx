@@ -93,6 +93,9 @@ const Experience = () => {
               {/* Experience Details */}
               <div className={style.experienceDetails}>
                 <h6 className="text-xl font-semibold">{experience.title}</h6>
+                <p className={style.company}>
+                  {experience.company} · {experience.location}
+                </p>
                 <div className={`mt-1 ${style.expDate}`}>{experience.dates}</div>
                 <div className="text-left mt-2 md:mt-0">
                  <ul className="list-disc pl-5">
