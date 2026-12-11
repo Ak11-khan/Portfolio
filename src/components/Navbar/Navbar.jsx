@@ -13,7 +13,10 @@ const Navbar = () => {
   return (
     <div className={`relative text-customPalette-lightPurple font-bold py-4 z-10 ${styles.navbar}`}>
       <Link to="/" className={styles.logo} aria-label="Arfa Khan - Home">
-        <span className={styles.logoText}>AK</span>
+        <span className={styles.prompt}>&gt;_</span>
+        <span className={styles.bracket}>&lt;</span>
+        <span className={styles.logoName}>ArfaKhan</span>
+        <span className={styles.bracket}> /&gt;</span>
       </Link>
 
       {/* Hamberger icon for small screen */}

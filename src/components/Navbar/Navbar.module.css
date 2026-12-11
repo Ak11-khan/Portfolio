@@ -1,29 +1,36 @@
 
-/* AK logo with the same gradient ring as my hero photo */
+/* terminal style logo:  >_ <ArfaKhan /> */
 .logo {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  border: 3px solid transparent;
-  background: linear-gradient(#120743, #120743) padding-box,
-    linear-gradient(45deg, #270f8b, #06b6d4, #c78abf, #270f8b) border-box;
+  font-family: "Fira Code", Consolas, "Courier New", monospace;
+  font-size: 22px;
+  font-weight: 700;
+  white-space: nowrap;
   transition: transform 0.2s;
 }
 
 .logo:hover {
-  transform: rotate(-8deg) scale(1.05);
+  transform: translateY(-2px);
 }
 
-.logoText {
-  font-size: 20px;
-  font-weight: 800;
-  background: linear-gradient(90deg, #9fd8ff, #c78abf);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.prompt {
+  color: #06b6d4;
+  margin-right: 12px;
+}
+
+.bracket {
+  color: #f5b8e0;
+}
+
+.logoName {
+  color: #ffffff;
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 17px;
+  }
 }
 
 /* navbar lines up with the hero: same width and same side space */
