@@ -25,3 +25,15 @@
   background-clip: text;
   color: transparent;
 }
+
+/* navbar lines up with the hero: same width and same side space */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}

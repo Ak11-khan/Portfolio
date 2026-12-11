@@ -11,7 +11,7 @@ const Navbar = () => {
   };
 
   return (
-    <div className="relative flex items-center justify-around  text-customPalette-lightPurple  font-bold  py-4  rounded   z-10  md:flex-1 ">
+    <div className={`relative text-customPalette-lightPurple font-bold py-4 z-10 ${styles.navbar}`}>
       <Link to="/" className={styles.logo} aria-label="Arfa Khan - Home">
         <span className={styles.logoText}>AK</span>
       </Link>
