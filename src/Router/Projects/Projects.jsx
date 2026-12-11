@@ -5,15 +5,20 @@ import style from "./Projects.module.css";
 
 const Projects = () => {
   return (
-    <div id="projects" className="my-14">
+    <div id="projects" className={`my-10 ${style.projectsPage}`}>
       <div className={style.projectItem}>
         <h1 className="text-purple-lightPurple lg:text-3xl text-2xl font-semibold ">My Latest <span className="text-white lg:text-3xl text-2xl font-thin">Projects</span></h1>
         <p className="text-white lg:text-lg text-base mt-2 mb-8">
-  Explore my projects that showcase my skills and creativity. From web applications to innovative solutions, each project reflects my commitment to quality and excellence.Click the button below to access the dashboard and see more details.
+  Here are the projects I built, from Laravel web apps to AI agents in Python. Open the code or try the live demo on each card. You can see all my work on GitHub.
 </p>
-        <button className="">
-          Dashboard
-        </button>
+        <a
+          href="https://github.com/Ak11-khan"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={style.githubBtn}
+        >
+          See All on GitHub
+        </a>
       </div>
 
       <div className={style.projectContainer}>

@@ -74,7 +74,7 @@ const Contact = () => {
         <div className={style.contact_section}>
           <h1 className="text-purple-lightPurple lg:text-3xl text-2xl font-semibold">
             Contact{" "}
-            <span className="text-white lg:text-3xl text-2xl font-thin">Us</span>
+            <span className="text-white lg:text-3xl text-2xl font-thin">Me</span>
           </h1>
 
           <p className="text-white lg:text-lg text-base mt-2 mb-16">
@@ -129,7 +129,7 @@ const Contact = () => {
 
         <div className={style.contact_form}>
           {/* Resume PDF must be inside the public/ folder */}
-          <a href="/ArfaKhan_Software_Developer_Resume.pdf" download>
+          <a href="/ArfaKhan_Software_Developer_Resume.pdf" target="_blank" rel="noopener noreferrer">
             <ContactButton
               type="button"
               isOutline={true}

@@ -85,3 +85,30 @@
     }
   }
   
+/* same width as the other pages */
+.projectsPage {
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 16px;
+}
+
+.projectContainer {
+  max-width: 100%;
+}
+
+.githubBtn {
+  display: inline-block;
+  background-color: #777dcc;
+  padding: 10px 22px;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.githubBtn:hover {
+  background-color: #ffffff;
+  color: #4a3fbf;
+  transform: translateY(-2px);
+}

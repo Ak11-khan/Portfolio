@@ -101,7 +101,7 @@ const Services = () => {
                 <div className={style.iconRound}>
                   <FontAwesomeIcon
                     icon={iconMapping[item.icon]}
-                    size="3x"
+                    size="2x"
                     style={{ color: "#777DCC" }}
                   />
                 </div>
