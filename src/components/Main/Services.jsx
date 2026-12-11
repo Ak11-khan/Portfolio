@@ -7,23 +7,38 @@ import style from "./Services.module.css";
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faClipboardList,
-  faCogs,
-  faPalette,
-  faRocket,
-  faClipboardCheck,
+  faCode,
+  faRobot,
   faPlug,
+  faDatabase,
+  faChartLine,
+  faVial,
+  faChevronLeft,
+  faChevronRight,
 } from "@fortawesome/free-solid-svg-icons";
 
 // FontAwesome icon mapping
 const iconMapping = {
-  faClipboardList,
-  faCogs,
-  faPalette,
-  faRocket,
-  faClipboardCheck,
+  faCode,
+  faRobot,
   faPlug,
+  faDatabase,
+  faChartLine,
+  faVial,
 };
+
+// my own arrows so both sides look the same
+const PrevArrow = ({ onClick }) => (
+  <button className={`${style.arrow} ${style.arrowLeft}`} onClick={onClick} aria-label="Previous">
+    <FontAwesomeIcon icon={faChevronLeft} />
+  </button>
+);
+
+const NextArrow = ({ onClick }) => (
+  <button className={`${style.arrow} ${style.arrowRight}`} onClick={onClick} aria-label="Next">
+    <FontAwesomeIcon icon={faChevronRight} />
+  </button>
+);
 
 // Animation variants
 const variants = {
@@ -54,6 +69,8 @@ const Services = () => {
     arrows: true,
     slidesToShow: slides,
     slidesToScroll: slides,
+    prevArrow: <PrevArrow />,
+    nextArrow: <NextArrow />,
   };
 
   return (
