@@ -1,61 +1,34 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import service from "../../data/service.json";
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
 import style from "./Services.module.css";
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faClipboardList,
-  faCogs,
-  faPalette,
-  faRocket,
-  faClipboardCheck,
+  faCode,
+  faRobot,
   faPlug,
+  faDatabase,
+  faChartLine,
+  faVial,
 } from "@fortawesome/free-solid-svg-icons";
 
 // FontAwesome icon mapping
 const iconMapping = {
-  faClipboardList,
-  faCogs,
-  faPalette,
-  faRocket,
-  faClipboardCheck,
+  faCode,
+  faRobot,
   faPlug,
+  faDatabase,
+  faChartLine,
+  faVial,
 };
 
-// Animation variants
-const variants = {
-  initial: { x: "-100%", opacity: 0 },
-  animate: { x: 0, opacity: 1 },
-  exit: { x: "100%", opacity: 0 },
-};
-
-const getSlidesToShow = (width) => {
-  if (width <= 850) return 1;
-  if (width <= 1044) return 2;
-  return 3;
+// cards come in one by one
+const cardVariants = {
+  hidden: { opacity: 0, y: 30 },
+  show: (i) => ({ opacity: 1, y: 0, transition: { delay: i * 0.1 } }),
 };
 
 const Services = () => {
-  const [slides, setSlides] = useState(() => getSlidesToShow(window.innerWidth));
-
-  useEffect(() => {
-    const onResize = () => setSlides(getSlidesToShow(window.innerWidth));
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
-
-  const sliderSettings = {
-    dots: true,
-    infinite: true,
-    speed: 500,
-    arrows: true,
-    slidesToShow: slides,
-    slidesToScroll: slides,
-  };
-
   return (
     <div id="service" className="mb-6">
       <motion.div className={style.serviceContainer}>
@@ -68,36 +41,29 @@ const Services = () => {
         </p>
       </motion.div>
 
-      <div className={style.sliderContainer}>
-        <Slider key={slides} {...sliderSettings}>
-          {service.map((item, index) => (
-            <motion.div
-              key={index}
-              className={style.sliderItem}
-              variants={variants}
-              initial="initial"
-              animate="animate"
-              exit="exit"
-              transition={{ duration: 0.5 }}
-            >
-              <div className={style.cardDiv}>
-                <div className={style.iconRound}>
-                  <FontAwesomeIcon
-                    icon={iconMapping[item.icon]}
-                    size="3x"
-                    style={{ color: "#777DCC" }}
-                  />
-                </div>
-                <div className={style.content}>
-                  <h3 className={style.cardTitle}>{item.title}</h3>
-                  <p className={`text-base text-center transition-all duration-300 ${style.paragraph}`}>
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </Slider>
+      {/* all cards show at once, no scroller */}
+      <div className={style.cardsGrid}>
+        {service.map((item, index) => (
+          <motion.div
+            key={item.title}
+            className={style.cardDiv}
+            custom={index}
+            variants={cardVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true }}
+          >
+            <div className={style.iconRound}>
+              <FontAwesomeIcon
+                icon={iconMapping[item.icon]}
+                size="2x"
+                style={{ color: "#777DCC" }}
+              />
+            </div>
+            <h3 className={style.cardTitle}>{item.title}</h3>
+            <p className={style.paragraph}>{item.description}</p>
+          </motion.div>
+        ))}
       </div>
     </div>
   );

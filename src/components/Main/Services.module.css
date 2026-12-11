@@ -1,229 +1,78 @@
-.serviceContainer{
+.serviceContainer {
   background-color: #120743;
   padding: 40px;
   border-radius: 10px 10px 0px 0px;
-  box-shadow: 0 0 50px #270F8C;
+  box-shadow: 0 0 50px #270f8c;
   border-top-width: 1px;
   width: 100%;
 }
 
-/* Ensure that the slider items are correctly sized */
-.sliderContainer {
-  width: 100%;
-  position: relative; /* Ensure arrows are positioned relative to this container */
-  /* background: linear-gradient(to bottom, #120743, #270F8C); */
-  background: linear-gradient(to right, #958db3, #f0eff3,#958db3);
-  border-top-width: 1px;
-  box-shadow: 0 0 50px #270F8C;
+/* 3 cards in a row on laptop, 2 on tablet, 1 on phone */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  padding: 40px;
+  background: linear-gradient(to right, #958db3, #f0eff3, #958db3);
+  box-shadow: 0 0 50px #270f8c;
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
-  padding: 24px;
-
-}
-.sliderItem {
-  width: 100%;
-  max-width: 100%;
-  background: transparent;
-  border-radius: 8px;
-  padding: 10px;
-  box-sizing: border-box;
-  text-align: center;
-  display: flex !important;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: 400px;
 }
 
 .cardDiv {
-width: 100%;
-  max-width: 500px;
-  min-height: 350px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-
-  padding: 20px;
-  box-sizing: border-box;
-
+  padding: 32px 24px;
   border-radius: 14px;
-  background: rgba(22, 22, 55, 0.823);
+  background: rgba(22, 22, 55, 0.88);
   border: 2px solid #0f1130;
   color: #ffffff;
   text-align: center;
   box-shadow: 0 4px 6px rgba(100, 98, 98, 0.2);
-  overflow: hidden;
-  transition: transform 0.2s;
-}
-  .cardDiv:hover {
-    transform: scale(1.05);
-  }
-  /* Paragraph styling */
-.paragraph {
-  display: -webkit-box; 
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  -webkit-line-clamp: 3; /* Show 3 lines by default */
-  line-height: 1.5; 
-  transition: max-height 0.3s ease;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-/* Show full paragraph on hover */
-.cardDiv:hover .paragraph {
-  display: block; 
-  -webkit-line-clamp: unset; /* Remove line clamp */
-  overflow: visible; /* Ensure all text is visible */
+.cardDiv:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(18, 7, 67, 0.45);
 }
 
-.iconRound{
+.iconRound {
   display: flex;
   justify-content: center;
-  align-content: center;
   align-items: center;
+  width: 84px;
+  height: 84px;
   border-radius: 50%;
-  width: 120px;
   border: 3px solid mediumturquoise;
-  box-shadow: 0 0 25px mediumturquoise;
-  width: 120px;
-  height: 120px;
-margin-bottom: 16px;
+  box-shadow: 0 0 20px mediumturquoise;
+  margin-bottom: 20px;
 }
+
 .cardTitle {
   font-size: 20px;
   font-weight: bold;
-  margin-bottom: 8px;
-  
+  margin-bottom: 10px;
 }
 
-.sliderContainer :global(.slick-slide) {
-  box-sizing: border-box;
+.paragraph {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #dfd9ff;
 }
 
-.sliderContainer :global(.slick-slide > div) {
-  width: 100%;
-}
-
-.sliderContainer :global(.slick-list) {
-  overflow: hidden;
-}
-
-.sliderContainer :global(.slick-track) {
-  display: flex;
-  align-items: center;
-}
-.sliderContainer :global(.slick-slide .sliderItem) {
-  width: 100%;
-}
-/* 
-.cardButton {
-  -webkit-line-clamp: 2;
-}
-
-.cardDesc {
-  -webkit-line-clamp: 2;
-} */
-.line-clamp-3 {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  -webkit-line-clamp: 3;
-  line-height: 1.5; /* Adjust as needed */
-}
-
-@media (max-width: 360px) {
-
-/* .sliderItem {
-height:100px;
-} */
-}
-@media (max-width: 850px) {
-  .sliderContainer {
-    padding: 15px;
-  }
-
-  .sliderItem {
-    height: 400px;
-    padding: 10px;
-  }
-
-  .cardDiv {
-    width: 100%;
-    max-width: 350px;
-    min-height: 350px;
+@media (max-width: 1044px) {
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 28px;
   }
 }
 
-@media (max-width: 480px) {
-  .sliderContainer {
-    padding: 10px;
+@media (max-width: 650px) {
+  .cardsGrid {
+    grid-template-columns: 1fr;
+    padding: 18px;
+    gap: 18px;
   }
-
-  .sliderItem {
-    height: 390px;
-  }
-
-  .cardDiv {
-    width: 100%;
-    max-width: 320px;
-    min-height: 350px;
-    padding: 15px;
-  }
-
-  .iconRound {
-    width: 100px;
-    height: 100px;
-  }
-
-  .cardTitle {
-    font-size: 18px;
-  }
-}
-
-
-/* Custom slider dots */
-.sliderContainer :global(.slick-dots li button:before) {
-  display: none;
-}
-
-.sliderContainer :global(.slick-dots li button) {
-  width: 10px;
-  height: 10px;
-  padding: 0;
-  border-radius: 50%;
-  background: #120743;
-  opacity: 0.35;
-}
-
-.sliderContainer :global(.slick-dots li.slick-active button) {
-  opacity: 1;
-}
-
-/* Keep dots inside the slider container */
-.sliderContainer :global(.slick-dots) {
-  position: static;
-  margin-top: 16px;
-}
-
-.sliderContainer :global(.slick-dotted.slick-slider) {
-  margin-bottom: 0;
-}
-
-/* Keep arrows inside the slider */
-.sliderContainer :global(.slick-slider) {
-  padding: 0 40px; /* space for the arrows on both sides */
-}
-
-.sliderContainer :global(.slick-prev),
-.sliderContainer :global(.slick-next) {
-  z-index: 2;
-}
-
-.sliderContainer :global(.slick-prev) {
-  left: 0;
-}
-
-.sliderContainer :global(.slick-next) {
-  right: 0;
 }
